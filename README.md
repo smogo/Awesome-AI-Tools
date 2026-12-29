@@ -153,6 +153,10 @@ Narzędzia AI do generowania i edycji obrazów, grafik oraz assetów 3D.
 
 Narzędzia do generowania i edycji wideo, audio oraz muzyki.
 
+- **LobbyClip – klipy z dwóch zdjęć**  
+  https://www.lobbyclip.com/  
+  Tworzy krótkie klipy duetowe ze zdjęć znajomych, par lub zwierząt; generowanie wideo jest płatne, a osobny podgląd układu zdjęć i pobieranie PNG są bezpłatne bez rejestracji.
+
 - **HeyGen – awatary AI i tłumaczenie wideo**  
   https://www.heygen.com/  
   Platforma umożliwiająca tworzenie spersonalizowanych filmów z wykorzystaniem awatarów AI. Oferuje tłumaczenie wideo, automatyczne napisy oraz synchronizację ruchu warg w ponad 175 językach.
